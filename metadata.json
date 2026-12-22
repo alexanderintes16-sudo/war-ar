@@ -1,0 +1,6 @@
+{
+  "name": "Strike AR",
+  "description": "Mobile-first WebAR Tactical First-Person Shooter with Three.js procedural weapons, PeerJS P2P multiplayer, solo bot arena, tactical gear, and killstreaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

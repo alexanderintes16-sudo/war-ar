@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Strike AR</string>
+    <string name="camera_desc">Allow rear camera for live AR combat overlay</string>
+</resources>
